@@ -1,0 +1,31 @@
+node_modules/
+
+# Meteor
+.meteor/local
+.meteor/meteorite
+.meteor/dev_bundle
+
+# Meteor Modern-Tools build context directories
+_build
+*/build-assets
+*/build-chunks
+
+# Rspack
+.rsdoctor
+
+# Secrets
+settings.json
+settings-*.json
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~

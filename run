@@ -1,0 +1,2 @@
+#!/bin/bash
+meteor --port 3100 --settings settings.json
