@@ -10,7 +10,7 @@
   "dependencies": {
     "@accounts/client": "^0.33.1",
     "@babel/runtime": "^7.23.5",
-    "@everworker/oneringai": "^0.1.4",
+    "@everworker/oneringai": "github:Integrail/oneringai",
     "@swc/helpers": "^0.5.17",
     "@types/react-router-dom": "^5.3.3",
     "bootstrap": "^5.3.8",
